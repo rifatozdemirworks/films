@@ -15,4 +15,10 @@ a{color:inherit}
 <body><div class="w">
 <video src="../v/seagull.mp4" poster="../v/seagull.jpg" controls preload="metadata"></video>
 <p>A preview film for Seagull Inn · Rifat Özdemir Works</p>
-</div></body></html>
+</div><script>
+document.querySelectorAll('video').forEach(function(v){var sent=false;v.addEventListener('play',function(){
+if(sent||!window.goatcounter||!window.goatcounter.count)return;sent=true;
+window.goatcounter.count({path:'play'+location.pathname,title:'PLAY '+document.title,event:true});});});
+</script>
+<script data-goatcounter="https://rifatozdemirworks.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
